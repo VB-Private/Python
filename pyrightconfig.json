@@ -1,0 +1,22 @@
+{
+    "include": [
+        "**/*.py"
+    ],
+    "exclude": [
+        "**/__pycache__",
+        "**/.venv",
+        "**/node_modules"
+    ],
+    "extraPaths": [
+        "C:\\Users\\iPadi\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages"
+    ],
+    "pythonVersion": "3.13",
+    "pythonPlatform": "Windows"
+}
+
+
+
+
+
+
+
